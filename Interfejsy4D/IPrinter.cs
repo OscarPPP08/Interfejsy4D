@@ -8,10 +8,10 @@ namespace Interfejsy4D
 {
     internal interface IPrinter
     {
-        void Drukowanie();
+        void Drukowanie(string tresc);
         void DrukowanieStronyDomyslnej();
-        void UstawienieAdresuIp();
-        void WyswietlenieAdresuIp();
+        void UstawienieAdresuIp(string ip);
+        string WyswietlenieAdresuIp();
         void CzyszczenieKolejki();
     }
 }

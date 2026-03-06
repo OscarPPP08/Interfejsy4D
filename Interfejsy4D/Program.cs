@@ -1,7 +1,8 @@
 ﻿using Interfejsy4D;
 
-List<IZwierze> listaZwierzat = new List<IZwierze>();
-listaZwierzat.Add(new Pies());
+DrukarkaLaserowa drukarkaLas = new DrukarkaLaserowa();
 
-listaZwierzat[0].Rosnie();
-listaZwierzat[0].Zdycha();
+drukarkaLas.Drukowanie("tresc bla bla bla");
+drukarkaLas.DrukowanieStronyDomyslnej();
+drukarkaLas.UstawienieAdresuIp("192.205.111.111");
+Console.WriteLine(drukarkaLas.WyswietlenieAdresuIp());
